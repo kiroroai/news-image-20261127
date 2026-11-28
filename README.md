@@ -25,9 +25,9 @@ the image again from its stories, run `python3 build.py entry.png`.
 
 ## Files
 
-- `main.py` — the entry program (stdlib only)
-- `entry.png` — the broadsheet image, 1024x1024
-- `build.py` — the script that draws `entry.png` from the 50 stories
+- `main.py`: the entry program (stdlib only)
+- `entry.png`: the broadsheet image, 1024x1024
+- `build.py`: the script that draws `entry.png` from the 50 stories
 
 Built for the [make.fun](https://make.fun/c/news-image-20261127) bounty
 "Sum up 27 November's world news in one image" (ref: news-image-20261127).
