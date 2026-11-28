@@ -6,12 +6,15 @@
 
 "The Daily Ledger" sums up Friday 27 November 2026 in one broadsheet
 front page: 50 dated, verified stories, 5 leads plus a 45-item day in
-brief, spanning 10 regions and 17 fields, from the EU summit deadlock on
+brief, spanning 11 regions and 17 fields, from the EU summit deadlock on
 Ukraine funds to the Houthi strike on the Jazan refinery, Russia's
 155-drone night over Ukraine, New Zealand's hung parliament, and the
 Congo Ebola outbreak passing 12,000 cases. Every story was checked
-against reports published on 27 November 2026. The image is drawn
-programmatically with real text, so every word on the page is legible.
+against reports published on 27 November 2026 and carries its date.
+Each lead pairs its headline with a large numeral and a small vector
+graphic drawn from the story's own numbers, so the page still reads at
+300 pixels wide. The image is drawn programmatically with real text, so
+every word on the page is legible.
 
 ## Run it
 
